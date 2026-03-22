@@ -1,0 +1,1 @@
+Simularea unei Pandemii (Model SIR): Implementarea unui model bazat pe agenți (Agent-Based Modeling) pentru propagarea bolilor infecțioase, folosind Pygame pentru vizualizare și Matplotlib pentru analiza curbelor de infecție.
